@@ -1,69 +1,69 @@
 {
-  "generated": "2026-12-16T05:29:21Z",
+  "generated": "2026-12-16T20:40:50Z",
   "sources": {
     "fires": {
       "count": 0,
-      "updated": "2026-12-16T05:29:22Z",
-      "seconds": 0.8
+      "updated": "2026-12-16T20:40:50Z",
+      "seconds": 0.3
     },
     "storms": {
       "count": 0,
-      "updated": "2026-12-16T05:29:22Z",
-      "seconds": 0.0
+      "updated": "2026-12-16T20:40:50Z",
+      "seconds": 0.2
     },
     "storm_tracks": {
       "count": 0,
-      "updated": "2026-12-16T05:29:22Z",
+      "updated": "2026-12-16T20:40:50Z",
       "seconds": 0.0
     },
     "gdacs": {
       "count": 0,
-      "updated": "2026-12-16T05:29:23Z",
-      "seconds": 0.8
+      "updated": "2026-12-16T20:40:55Z",
+      "seconds": 4.5
     },
     "forecast": {
       "count": 533,
-      "updated": "2026-12-16T05:29:24Z",
-      "seconds": 1.2
+      "updated": "2026-12-16T20:40:56Z",
+      "seconds": 0.7
     },
     "airquality": {
       "count": 533,
-      "updated": "2026-12-16T05:29:26Z",
-      "seconds": 2.5
+      "updated": "2026-12-16T20:40:57Z",
+      "seconds": 1.4
     },
     "space": {
       "count": 0,
-      "updated": "2026-12-16T05:29:26Z",
-      "seconds": 0.1
+      "updated": "2026-12-16T20:40:57Z",
+      "seconds": 0.2
     },
     "security": {
       "count": 0,
-      "updated": "2026-12-16T05:29:46Z",
-      "seconds": 19.7
+      "updated": "2026-12-16T20:41:23Z",
+      "seconds": 25.3
     },
     "aviation_incidents": {
-      "count": 43,
-      "updated": "2026-12-16T05:29:48Z",
-      "seconds": 2.1
+      "count": 60,
+      "updated": "2026-12-16T20:41:24Z",
+      "seconds": 1.8
     },
     "severe_weather": {
-      "count": 7,
-      "updated": "2026-12-16T05:30:05Z",
-      "seconds": 16.8
+      "count": 13,
+      "updated": "2026-12-16T20:41:46Z",
+      "seconds": 21.8
     },
     "mass_movements": {
       "count": 0,
-      "updated": "2026-12-16T05:32:09Z",
-      "seconds": 124.3
+      "updated": "2026-12-16T20:43:18Z",
+      "seconds": 92.3
     },
     "advisories": {
       "count": 0,
-      "updated": "2026-12-16T05:32:10Z",
-      "seconds": 0.6
+      "updated": "2026-12-16T20:43:19Z",
+      "seconds": 0.5
     },
     "volcanoes": {
       "count": 31,
-      "updated": "2026-12-16T05:32:10Z",
+      "updated": "2026-12-16T20:43:19Z",
       "seconds": 0.1
     }
   }
