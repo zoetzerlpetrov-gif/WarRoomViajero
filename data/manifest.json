@@ -1,70 +1,70 @@
 {
-  "generated": "2027-01-02T04:30:58Z",
+  "generated": "2027-01-02T17:48:10Z",
   "sources": {
     "fires": {
       "count": 0,
-      "updated": "2027-01-02T04:30:59Z",
-      "seconds": 0.4
+      "updated": "2027-01-02T17:48:10Z",
+      "seconds": 0.3
     },
     "storms": {
       "count": 0,
-      "updated": "2027-01-02T04:30:59Z",
-      "seconds": 0.2
+      "updated": "2027-01-02T17:48:10Z",
+      "seconds": 0.1
     },
     "storm_tracks": {
       "count": 0,
-      "updated": "2027-01-02T04:30:59Z",
+      "updated": "2027-01-02T17:48:10Z",
       "seconds": 0.0
     },
     "gdacs": {
       "count": 0,
-      "updated": "2027-01-02T04:30:59Z",
+      "updated": "2027-01-02T17:48:11Z",
       "seconds": 0.5
     },
     "forecast": {
       "count": 533,
-      "updated": "2027-01-02T04:31:00Z",
+      "updated": "2027-01-02T17:48:12Z",
       "seconds": 0.7
     },
     "airquality": {
       "count": 533,
-      "updated": "2027-01-02T04:31:02Z",
+      "updated": "2027-01-02T17:48:13Z",
       "seconds": 1.6
     },
     "space": {
       "count": 0,
-      "updated": "2027-01-02T04:31:02Z",
-      "seconds": 0.3
+      "updated": "2027-01-02T17:48:13Z",
+      "seconds": 0.2
     },
     "security": {
       "count": 0,
-      "updated": "2027-01-02T04:31:35Z",
-      "seconds": 33.4
+      "updated": "2027-01-02T17:48:36Z",
+      "seconds": 22.8
     },
     "aviation_incidents": {
       "count": 60,
-      "updated": "2027-01-02T04:31:37Z",
-      "seconds": 1.6
+      "updated": "2027-01-02T17:48:38Z",
+      "seconds": 1.5
     },
     "severe_weather": {
-      "count": 39,
-      "updated": "2027-01-02T04:32:09Z",
-      "seconds": 32.7
+      "count": 30,
+      "updated": "2027-01-02T17:48:59Z",
+      "seconds": 21.0
     },
     "mass_movements": {
       "count": 0,
-      "updated": "2027-01-02T04:33:48Z",
-      "seconds": 98.1
+      "updated": "2027-01-02T17:50:32Z",
+      "seconds": 93.3
     },
     "advisories": {
       "count": 0,
-      "updated": "2027-01-02T04:33:48Z",
+      "updated": "2027-01-02T17:50:32Z",
       "seconds": 0.4
     },
     "volcanoes": {
       "count": 31,
-      "updated": "2027-01-02T04:33:49Z",
-      "seconds": 0.6
+      "updated": "2027-01-02T17:50:32Z",
+      "seconds": 0.0
     }
   }
 }
